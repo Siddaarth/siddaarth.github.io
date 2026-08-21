@@ -161,15 +161,34 @@ footer { margin-top: 30px; padding: 20px 0 34px; border-top: 1px solid var(--lin
   .nav-inner { align-items: flex-start; gap: 14px; padding: 16px 0; }
   nav { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
   nav a { font-size: 13px; }
-  .about { align-items: flex-start; padding-top: 42px; }
-  .profile-card { width: min(270px, 100%); order: -1; }
+  .about {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+    padding: 38px 0 44px;
+  }
+  .about-text { width: 100%; min-width: 0; }
+  .profile-card {
+    width: min(270px, 100%);
+    align-self: center;
+    order: -1;
+  }
+  .section { padding: 24px 0 40px; }
+  .section h2 { margin-bottom: 20px; }
+  .photos-page { padding-top: 38px; }
+  .photos-page h1 { margin-bottom: 24px; }
+  .photo-grid,
+  .photo-feature-layout,
+  .photo-column { gap: 14px; }
+  .photo-feature-layout { margin-bottom: 14px; }
 }
 
 @media (max-width: 480px) {
   .nav-inner { display: grid; }
   nav { justify-content: flex-start; }
-  .about-text { min-width: 0; }
   h1 { font-size: 30px; }
+  .about-text h1 { margin-bottom: 17px; }
+  .profile-card { width: min(250px, 100%); }
   .writing-item { grid-template-columns: 1fr; gap: 4px; }
   .photo-grid { grid-template-columns: 1fr; }
   .photo-feature-layout { grid-template-columns: 1fr; }
