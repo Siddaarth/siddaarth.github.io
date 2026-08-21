@@ -49,14 +49,14 @@ function App() {
             <p>
               In the past, I've worked on adding support for{' '}
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
-                sparse-attention inference
+                sparse attention inference
               </a>{' '}
               and training new speculative-decoding heads at NVIDIA.
             </p>
             <p>
               I'm currently an intern at OpenAI, working on our{' '}
               <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
-                distributed in-memory cache
+                distributed caching service
               </a>.
             </p>
             <p>
