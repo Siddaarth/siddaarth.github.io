@@ -1,5 +1,6 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import "./styles.css";
 
 const writing = [
@@ -77,9 +78,15 @@ function App() {
               alt="Siddaarth Prasanna in graduation attire"
             />
             <div className="profile-links">
-              <a href="mailto:siddaarth04@gmail.com">Email</a>
-              <a href="https://github.com/Siddaarth" target="_blank" rel="noreferrer">GitHub</a>
-              <a href="https://www.linkedin.com/in/siddaarth-prasanna/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="mailto:siddaarth04@gmail.com" aria-label="Email" title="Email">
+                <FaEnvelope aria-hidden="true" />
+              </a>
+              <a href="https://github.com/Siddaarth" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+                <FaGithub aria-hidden="true" />
+              </a>
+              <a href="https://www.linkedin.com/in/siddaarth-prasanna/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <FaLinkedinIn aria-hidden="true" />
+              </a>
             </div>
           </aside>
         </section>

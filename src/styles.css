@@ -68,27 +68,28 @@ h1 { margin-bottom: 3px; font-size: 34px; line-height: 1.2; font-weight: 600; le
 
 .profile-links {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 7px;
-  margin-top: 14px;
+  gap: 8px;
+  margin-top: 10px;
 }
 
 .profile-links a {
-  padding: 4px 11px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--light);
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
   color: var(--text);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.4;
+  font-size: 17px;
+  line-height: 1;
+  transition: color 150ms ease, background-color 150ms ease;
 }
 
 .profile-links a:hover,
 .profile-links a:focus-visible {
   color: var(--accent);
-  border-color: var(--accent);
+  background: var(--light);
   text-decoration: none;
 }
 
