@@ -44,7 +44,7 @@ function App() {
 
             <p>
               I'm a senior studying computer science at the University of
-              California, Los Angeles. I'm interested in efficient, scalable
+              California, Los Angeles. I'm interested in building efficient, scalable
               systems for machine learning.
             </p>
             <p>
