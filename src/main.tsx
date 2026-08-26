@@ -68,7 +68,7 @@ function App() {
               You can keep up with what I'm eating on my{' '}
               <a href="https://beliapp.co/app/siddaarth" target="_blank" rel="noreferrer">Beli</a>{' '}
               or watch me try to get faster on{' '}
-              <a href="https://www.strava.com/athletes/114146977" target="_blank" rel="noreferrer">Strava</a>.
+              <a href="https://www.strava.com/athletes/114146977" target="_blank" rel="noreferrer">Strava</a>!
             </p>
           </div>
 
