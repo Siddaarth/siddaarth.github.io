@@ -1,6 +1,6 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaEnvelope, FaGithub, FaLinkedinIn, FaStrava, FaXTwitter } from "react-icons/fa6";
 import "./styles.css";
 
 const writing = [
@@ -48,21 +48,24 @@ function App() {
               systems for machine learning.
             </p>
             <p>
-              In the past, I've worked on adding support for{' '}
+              This fall, I worked on Tesla's Autopilot team, where I trained
+              speculative decoding models and wrote GPU kernels to make robot
+              and game agent policies run 3× faster.
+            </p>
+            <p>
+              Over the summer at OpenAI, I rewrote the gateway for our{' '}
+              <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
+                distributed caching service
+              </a>{' '}
+              in Rust.
+            </p>
+            <p>
+              I also spent two springs at NVIDIA working on{' '}
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
                 sparse attention inference
               </a>{' '}
-              and training new speculative-decoding heads at NVIDIA.
-            </p>
-            <p>
-              I'm currently an intern at OpenAI, working on our{' '}
-              <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
-                distributed caching service
-              </a>.
-            </p>
-            <p>
-              This fall, I'll be interning on the Tesla Autopilot team, working
-              on optimizing large-scale distributed training.
+              and speculative decoding. In between, I built tools for quant
+              research at Xantium.
             </p>
             <p>
               You can keep up with what I'm eating on my{' '}
@@ -86,6 +89,15 @@ function App() {
               </a>
               <a href="https://www.linkedin.com/in/siddaarth-prasanna/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
                 <FaLinkedinIn aria-hidden="true" />
+              </a>
+              <a href="https://x.com/siddaarth04" target="_blank" rel="noreferrer" aria-label="X" title="X">
+                <FaXTwitter aria-hidden="true" />
+              </a>
+              <a href="https://www.strava.com/athletes/114146977" target="_blank" rel="noreferrer" aria-label="Strava" title="Strava">
+                <FaStrava aria-hidden="true" />
+              </a>
+              <a href="https://beliapp.co/app/siddaarth" target="_blank" rel="noreferrer" aria-label="Beli" title="Beli">
+                <img src="./beli.jpg" alt="" width="30" height="30" />
               </a>
             </div>
           </aside>

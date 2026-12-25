@@ -57,7 +57,7 @@ h1 { margin-bottom: 3px; font-size: 34px; line-height: 1.2; font-weight: 600; le
   flex-shrink: 0;
 }
 
-.profile-card img {
+.profile-card > img {
   display: block;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -69,14 +69,16 @@ h1 { margin-bottom: 3px; font-size: 34px; line-height: 1.2; font-weight: 600; le
 .profile-links {
   display: flex;
   justify-content: center;
-  gap: 8px;
+  gap: 4px;
   margin-top: 10px;
 }
 
+.profile-links img { mix-blend-mode: multiply; }
+
 .profile-links a {
   display: inline-flex;
-  width: 30px;
-  height: 30px;
+  width: 36px;
+  height: 40px;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
