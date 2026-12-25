@@ -48,7 +48,9 @@ function App() {
               systems for machine learning.
             </p>
             <p>
-              Most recently, I helped teach Optimus at Tesla. Before that, I worked on{' '}
+              Most recently, I helped teach{' '}
+              <a href="https://www.tesla.com/AI" target="_blank" rel="noreferrer">Optimus</a>.
+              Before that, I worked on{' '}
               <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
                 distributed caching
               </a>{' '}
@@ -56,7 +58,11 @@ function App() {
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
                 sparse attention inference
               </a>{' '}
-              and speculative decoding at NVIDIA.
+              and{' '}
+              <a href="https://nvidia.github.io/TensorRT-LLM/features/speculative-decoding.html" target="_blank" rel="noreferrer">
+                speculative decoding
+              </a>{' '}
+              at NVIDIA.
             </p>
             <p>
               You can keep up with what I'm eating on my{' '}
