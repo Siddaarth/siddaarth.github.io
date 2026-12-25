@@ -51,19 +51,17 @@ function App() {
               This fall, I worked on teaching Optimus at Tesla.
             </p>
             <p>
-              Over the summer at OpenAI, I rewrote the gateway for our{' '}
+              Over the summer, I interned at OpenAI, working on our{' '}
               <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
                 distributed caching service
-              </a>{' '}
-              in Rust.
+              </a>.
             </p>
             <p>
-              I also spent two springs at NVIDIA working on{' '}
+              In the past, I've worked on adding support for{' '}
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
                 sparse attention inference
               </a>{' '}
-              and speculative decoding. In between, I built tools for quant
-              research at Xantium.
+              and training new speculative-decoding heads at NVIDIA.
             </p>
             <p>
               You can keep up with what I'm eating on my{' '}
