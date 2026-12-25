@@ -48,20 +48,15 @@ function App() {
               systems for machine learning.
             </p>
             <p>
-              This fall, I worked on teaching Optimus at Tesla.
-            </p>
-            <p>
-              Over the summer, I interned at OpenAI, working on our{' '}
+              Most recently, I helped teach Optimus at Tesla. Before that, I worked on{' '}
               <a href="https://research.facebook.com/publications/scaling-memcache-at-facebook/" target="_blank" rel="noreferrer">
-                distributed caching service
-              </a>.
-            </p>
-            <p>
-              In the past, I've worked on adding support for{' '}
+                distributed caching
+              </a>{' '}
+              at OpenAI and on{' '}
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
                 sparse attention inference
               </a>{' '}
-              and training new speculative-decoding heads at NVIDIA.
+              and speculative decoding at NVIDIA.
             </p>
             <p>
               You can keep up with what I'm eating on my{' '}
