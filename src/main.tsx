@@ -58,11 +58,7 @@ function App() {
               <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/features/sparse-attention.md" target="_blank" rel="noreferrer">
                 sparse attention inference
               </a>{' '}
-              and{' '}
-              <a href="https://nvidia.github.io/TensorRT-LLM/features/speculative-decoding.html" target="_blank" rel="noreferrer">
-                speculative decoding
-              </a>{' '}
-              at NVIDIA.
+              and speculative decoding at NVIDIA.
             </p>
             <p>
               You can keep up with what I'm eating on my{' '}
