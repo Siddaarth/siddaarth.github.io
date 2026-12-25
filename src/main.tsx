@@ -48,7 +48,7 @@ function App() {
               systems for machine learning.
             </p>
             <p>
-              This fall, I worked on teaching Optimus and Digital Optimus at Tesla.
+              This fall, I worked on teaching Optimus at Tesla.
             </p>
             <p>
               Over the summer at OpenAI, I rewrote the gateway for our{' '}
