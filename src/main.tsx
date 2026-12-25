@@ -48,9 +48,7 @@ function App() {
               systems for machine learning.
             </p>
             <p>
-              This fall, I worked on Tesla's Autopilot team, where I trained
-              speculative decoding models and wrote GPU kernels to make robot
-              and game agent policies run 3× faster.
+              This fall, I worked on teaching Optimus and Digital Optimus at Tesla.
             </p>
             <p>
               Over the summer at OpenAI, I rewrote the gateway for our{' '}
